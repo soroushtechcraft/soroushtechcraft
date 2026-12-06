@@ -1,6 +1,6 @@
 <div align="center" >
 
- # SOROUSH TECHCRAFT 
+ # SOROUSH SOLEIMANI (SOROUSHTECHCRAFT)
 
 ### Software Engineer · AI Enthusiast · Cognitive Science Researcher
 
