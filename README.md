@@ -10,8 +10,9 @@
 </div>
 <div align="center">
 <a href="https://soroushtechcraft.ir/"> # see website</a> <br> </div>
+<div align="center">
 ---------------------------------------------------------------------------------
-
+</div>
 ## WHOAMI
 
 Hi! I'm Soroush, a software engineer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding the science behind human intelligence.
