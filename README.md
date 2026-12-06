@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://soroushtechcraft.ir/"> # SOROUSH TECHCRAFT</a>
+#<a href="https://soroushtechcraft.ir/">  SOROUSH TECHCRAFT</a>
 
 ### Software Engineer · AI Enthusiast · Cognitive Science Researcher
 
