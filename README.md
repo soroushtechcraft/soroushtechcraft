@@ -14,6 +14,7 @@
 ---------------------------------------------------------------------------------
  
 </div>
+---
 ## WHOAMI
 
 I'm Soroush Soleimani, a software engineer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding the science behind human intelligence.
