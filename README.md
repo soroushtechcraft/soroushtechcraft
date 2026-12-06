@@ -1,13 +1,13 @@
 <div align="center">
 
-#<a href="https://soroushtechcraft.ir/"> # SOROUSH TECHCRAFT </a>
+ # SOROUSH TECHCRAFT 
 
 ### Software Engineer · AI Enthusiast · Cognitive Science Researcher
 
 **Turning curiosity into technology.** 🚀
 
 </div>
-
+<a href="https://soroushtechcraft.ir/">see website</a>
 ---
 
 ## WHOAMI
