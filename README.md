@@ -1,4 +1,4 @@
-<div align="center" style="color:green">
+<div align="center" >
 
  # SOROUSH TECHCRAFT 
 
@@ -8,7 +8,7 @@
 
 </div>
 <div align="center">
-<a href="https://soroushtechcraft.ir/">see website</a> <br> </div>
+<a href="https://soroushtechcraft.ir/"> # see website</a> <br> </div>
 ---
 
 ## WHOAMI
