@@ -12,10 +12,11 @@
 <a href="https://soroushtechcraft.ir/"> # see website</a> <br> </div>
 <div align="center">
 ---------------------------------------------------------------------------------
+ 
 </div>
 ## WHOAMI
 
-Hi! I'm Soroush, a software engineer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding the science behind human intelligence.
+I'm Soroush Soleimani, a software engineer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding the science behind human intelligence.
 
 My interests lie at the intersection of **Software Engineering, Artificial Intelligence, and Cognitive Science**. I'm particularly fascinated by how human cognition, learning, memory, and decision-making can inspire the development of more intelligent AI systems.
 
