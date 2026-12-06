@@ -23,7 +23,7 @@ I enjoy building practical projects, experimenting with new technologies, explor
 - 🤖 Artificial Intelligence & Machine Learning
 - 🧠 Cognitive Science & Computational Cognition
 - 🔬 AI Research & Human-Inspired Intelligence
-- 💻 Software Engineering & Full-Stack Development
+- 💻 Software Engineering & Developer
 - 🐍 Python & Intelligent Systems
 - 🌐 Technology, Innovation & Open Source
 
