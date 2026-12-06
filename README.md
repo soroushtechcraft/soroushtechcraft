@@ -15,7 +15,7 @@
  
 </div>
 
-# WHOAMI
+# WHOAMI :
 
 I'm Soroush Soleimani, a software engineer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding the science behind human intelligence.
 
@@ -23,7 +23,7 @@ My interests lie at the intersection of **Software Engineering, Artificial Intel
 
 I enjoy building practical projects, experimenting with new technologies, exploring research ideas, and continuously expanding my knowledge across different areas of computer science.
 
-## What I'm Interested In
+## What I'm Interested In :
 
 -  Artificial Intelligence & Machine Learning
 -  Cognitive Science & Computational Cognition
