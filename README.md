@@ -1,6 +1,16 @@
-#SoroushTechCraft
+<div align="center">
 
-# WHOAMI
+# SOROUSH TECHCRAFT
+
+### Software Engineer · AI Enthusiast · Cognitive Science Researcher
+
+**Turning curiosity into technology.** 🚀
+
+</div>
+
+---
+
+## WHOAMI
 
 Hi! I'm Soroush, a software engineer and technology enthusiast passionate about building software, exploring artificial intelligence, and understanding the science behind human intelligence.
 
@@ -8,25 +18,31 @@ My interests lie at the intersection of **Software Engineering, Artificial Intel
 
 I enjoy building practical projects, experimenting with new technologies, exploring research ideas, and continuously expanding my knowledge across different areas of computer science.
 
-### What I'm Interested In
+## What I'm Interested In
 
 - 🤖 Artificial Intelligence & Machine Learning
 - 🧠 Cognitive Science & Computational Cognition
 - 🔬 AI Research & Human-Inspired Intelligence
-- 💻 Software Engineering & Developer
+- 💻 Software Engineering & Full-Stack Development
 - 🐍 Python & Intelligent Systems
 - 🌐 Technology, Innovation & Open Source
 
-### My Vision
+## My Vision
 
 My long-term goal is to explore the intersection of artificial intelligence and cognitive science, contributing to the development of intelligent systems inspired by human cognition.
 
 I believe the future of AI is not just about building more powerful models, but also about understanding intelligence itself.
 
-### Beyond Code
+## Beyond Code
 
 I'm the founder of **SoroushTechCraft**, where I explore technology, build projects, share knowledge, and turn ideas into practical solutions.
 
 I'm always learning, experimenting, and looking for better questions to ask.
 
-**Turning curiosity into technology.** 🚀
+---
+
+<div align="center">
+
+**Turning curiosity into technology.** ✨
+
+</div>
