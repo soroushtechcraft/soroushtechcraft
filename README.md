@@ -3,14 +3,14 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=soroushtechcraft/soroushtechcraft/README.md" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
-<div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=329300&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Soroush+Soleimani!;" />
-</div>
+
 <h3 align="center">A Developer Enthusiast<h3/>
 
 </br>
 
- # SOROUSH SOLEIMANI 
+<div align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=329300&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Soroush+Soleimani!;" />
+</div>
  ### ( SOROUSHTECHCRAFT )
 
 ### Software Engineer · AI Enthusiast · Cognitive Science Researcher
