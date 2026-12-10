@@ -1,8 +1,4 @@
-<div align="center" >
 
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=soroushtechcraft/soroushtechcraft/README.md" />
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
 
 <h3 align="center">A Developer Enthusiast<h3/>
 
@@ -55,6 +51,12 @@ I'm the founder of **SoroushTechCraft**, where I explore technology, build proje
 I'm always learning, experimenting, and looking for better questions to ask.
 
 ---
+<div align="center" >
+
+<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=soroushtechcraft/soroushtechcraft/README.md" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
+</div>
 
 <div align="center">
 
