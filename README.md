@@ -12,7 +12,8 @@
  #  SOROUSHTECHCRAFT 
 
 </div>
-### Software Engineer · AI Enthusiast · Cognitive Science Researcher
+
+## Software Engineer · AI Enthusiast · Cognitive Science Researcher
 
 **Turning curiosity into technology.** 🚀
 
