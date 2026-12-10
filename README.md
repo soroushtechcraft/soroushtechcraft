@@ -4,7 +4,7 @@
 </br>
 
 <div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=329300&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Soroush+Soleimani!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&color=329300&center=true&vCenter=true&width=500&height=70&duration=4000&lines=welcome!+👋;+I'm+Soroush+Soleimani!;" />
 </div>
 
 <div align="center">
