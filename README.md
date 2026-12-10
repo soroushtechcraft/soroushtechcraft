@@ -1,5 +1,5 @@
 
-<h3 align="center">A Developer Enthusiast<h3/>
+<h3 align="center">A Development Enthusiast<h3/>
 </br>
 
 <div align="center">
