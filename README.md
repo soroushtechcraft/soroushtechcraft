@@ -59,7 +59,7 @@ I'm always learning, experimenting, and looking for better questions to ask.
 
 <div align="center" >
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=Remeber:%20Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=45&pause=1000&color=329300&vCenter=true&width=435&lines=%20Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
 </div>
 
 <div align="center">
