@@ -15,7 +15,6 @@
 
 ## Software Engineer · AI Enthusiast · Cognitive Science Researcher
 
-**Turning curiosity into technology.** 🚀
 
 </div>
 <div align="center">
