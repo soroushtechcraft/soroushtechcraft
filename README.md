@@ -12,13 +12,13 @@
 
 **Software Engineer · AI Enthusiast · Cognitive Science Researcher**
 
-[Website](https://soroushtechcraft.ir/) · [GitHub](https://github.com/soroushtechcraft)
+[Website](https://soroushtechcraft.ir/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
 
 </div>
 
 ## About
 
-I'm Soroush. I build software, work with Python, and spend a lot of time learning how intelligent systems work.
+I'm Soroush Soleimani. I build software, work with Python, and spend a lot of time learning how intelligent systems work.
 
 My main interests are **software engineering, artificial intelligence, and cognitive science**. What draws me to cognitive science is the chance to study learning, memory, attention, and decision-making—and then ask what those findings can teach us about building better AI systems.
 
@@ -45,12 +45,13 @@ I prefer to describe a project by what someone can run and verify today. Planned
 - Human learning, memory, attention, and decision-making
 - Python and software engineering
 - Open-source tools and research projects
-
-<div align="left" >
+<hr>
+<div align="center" >
 
 [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=%20Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
 </div>
-##<hr>
+
+<hr>
 
 SoroushTechCraft is where I publish projects, document what I learn, and work through ideas that may become useful tools.
 
