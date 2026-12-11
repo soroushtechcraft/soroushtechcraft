@@ -16,6 +16,20 @@ My main interests are **software engineering, artificial intelligence, and cogni
 
 I use projects to test ideas and learn by doing. Some are practical developer tools; others are experiments that help me understand a topic more deeply.
 
+## Featured projects
+
+A selection of projects that best represents what I'm building and exploring:
+
+| Project | What it does |
+|---|---|
+| [**MindScope**](https://github.com/soroushtechcraft/MindScope) | A local-first cognitive research companion for recording focus sessions, trying a short word-recall task, and reviewing descriptive results. |
+| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | A growing, test-backed collection of advanced Python exercises focused on correctness, implementation choices, and engineering trade-offs. |
+| [**SoroushTechCraft Sentinel**](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) | A Python-based Telegram group management bot with moderation commands, audit events, and basic flood control. |
+| [**SoroushTechCraft Guardian**](https://github.com/soroushtechcraft/SoroushTechCraft-Guardian) | A Python service and Telegram assistant for DNS/TLS checks and domain-change monitoring. |
+| [**SoroushTechCraft Downloader**](https://github.com/soroushtechcraft/SoroushTechCraft-Downloader) | A Telegram bot that retrieves publicly accessible media through supported yt-dlp extractors. |
+
+These projects are at different stages of development. Their repositories describe the current implementation and its limitations; planned features are not presented as completed work.
+
 ## Areas I'm exploring
 
 - Artificial intelligence and machine learning
