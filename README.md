@@ -18,17 +18,17 @@ I use projects to test ideas and learn by doing. Some are practical developer to
 
 ## Featured projects
 
-A selection of projects that best represents what I'm building and exploring:
+These are the projects that best represent my current work. The stage shown here reflects what is implemented in each repository today, not its longer-term roadmap.
 
-| Project | What it does |
-|---|---|
-| [**MindScope**](https://github.com/soroushtechcraft/MindScope) | A local-first cognitive research companion for recording focus sessions, trying a short word-recall task, and reviewing descriptive results. |
-| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | A growing, test-backed collection of advanced Python exercises focused on correctness, implementation choices, and engineering trade-offs. |
-| [**SoroushTechCraft Sentinel**](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) | A Python-based Telegram group management bot with moderation commands, audit events, and basic flood control. |
-| [**SoroushTechCraft Guardian**](https://github.com/soroushtechcraft/SoroushTechCraft-Guardian) | A Python service and Telegram assistant for DNS/TLS checks and domain-change monitoring. |
-| [**SoroushTechCraft Downloader**](https://github.com/soroushtechcraft/SoroushTechCraft-Downloader) | A Telegram bot that retrieves publicly accessible media through supported yt-dlp extractors. |
+| Project | Focus | Current stage |
+|---|---|---|
+| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | Advanced Python exercises with reference implementations, tests, and engineering trade-off discussions. | **In progress** · 8 of 300 planned challenges published |
+| [**MindScope**](https://github.com/soroushtechcraft/MindScope) | A local-first cognitive research companion for recording focus sessions, trying a short word-recall task, and reviewing descriptive results. | **Research prototype** · Not a validated assessment or medical tool |
+| [**SoroushTechCraft Guardian**](https://github.com/soroushtechcraft/SoroushTechCraft-Guardian) | A FastAPI service and Telegram assistant for DNS/TLS inspection and domain-change monitoring. | **Early-stage implementation** · Core checks and monitoring are available |
+| [**SoroushTechCraft Sentinel**](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) | A Telegram group-management bot with moderation commands, audit events, and basic flood control. | **MVP** · Core moderation workflow implemented |
+| [**SoroushTechCraft Downloader**](https://github.com/soroushtechcraft/SoroushTechCraft-Downloader) | A Telegram bot for retrieving publicly accessible media through yt-dlp extractors. | **Early MVP** · Platform compatibility still needs ongoing integration testing |
 
-These projects are at different stages of development. Their repositories describe the current implementation and its limitations; planned features are not presented as completed work.
+I prefer to describe a project by what someone can run and verify today. Planned features are kept in the roadmap rather than presented as completed functionality.
 
 ## Areas I'm exploring
 
