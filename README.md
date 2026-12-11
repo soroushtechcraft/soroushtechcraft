@@ -8,7 +8,7 @@
 
 **Software Engineer · AI Enthusiast · Cognitive Science Researcher**
 
-[Website](https://soroushtechcraft.ir/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
+[Website](target:_blank:https://soroushtechcraft.ir/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
 
 </div>
 
