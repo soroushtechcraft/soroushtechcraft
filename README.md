@@ -46,7 +46,11 @@ I prefer to describe a project by what someone can run and verify today. Planned
 - Python and software engineering
 - Open-source tools and research projects
 
-## SoroushTechCraft
+<div align="left" >
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=%20Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
+</div>
+##<hr>
 
 SoroushTechCraft is where I publish projects, document what I learn, and work through ideas that may become useful tools.
 
@@ -59,7 +63,3 @@ SoroushTechCraft is where I publish projects, document what I learn, and work th
 
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=soroushtechcraft/soroushtechcraft/README.md" />
 
-<div align="center" >
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=%20Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
-</div>
