@@ -26,7 +26,7 @@ These are the projects that best represent my current work. The stage shown here
 
 | Project | Focus | Current stage |
 |---|---|---|
-| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | Advanced Python exercises with reference implementations, tests, and engineering trade-off discussions. | **In progress** · 8 of 300 planned challenges published |
+| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | Advanced Python exercises with reference implementations, tests, and engineering trade-off discussions. | **In progress** · 25 of 300 planned challenges published |
 | [**MindScope**](https://github.com/soroushtechcraft/MindScope) | A local-first cognitive research companion for recording focus sessions, trying a short word-recall task, and reviewing descriptive results. | **Research prototype** · Not a validated assessment or medical tool |
 | [**SoroushTechCraft Guardian**](https://github.com/soroushtechcraft/SoroushTechCraft-Guardian) | A FastAPI service and Telegram assistant for DNS/TLS inspection and domain-change monitoring. | **Early-stage implementation** · Core checks and monitoring are available |
 | [**SoroushTechCraft Sentinel**](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) | A Telegram group-management bot with moderation commands, audit events, and basic flood control. | **MVP** · Core moderation workflow implemented |
