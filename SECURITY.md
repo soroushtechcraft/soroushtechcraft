@@ -1,28 +1,12 @@
 # Security Policy
 
 ## Supported versions
+This profile repository is maintained on the latest `main` branch.
 
-Security reports are accepted for the latest code on the `main` branch. SoroushTechCraft GitHub profile is maintained as an evolving project; older commits and unreleased development snapshots may not receive security fixes.
+## Reporting
+Do not post private information, credentials, or exploitable details publicly. For a vulnerability affecting linked project code, report it through that project's Security tab using private vulnerability reporting when available, or contact the maintainer through the GitHub profile.
 
-## Reporting a vulnerability
+## Scope
+The profile README may load third-party badges, animations, and visitor-counter resources. Review external services before relying on them. Never embed tokens, private contact details, or sensitive information in profile content. Keep project status claims verifiable.
 
-Please do not publish exploitable details, credentials, personal data, or proof-of-concept payloads in public issues.
-
-Use GitHub's **Report a vulnerability** option in the repository's Security tab when private vulnerability reporting is available. If that option is unavailable, contact the maintainer through the GitHub profile and request a private disclosure channel. Include:
-- The affected commit or release and relevant GitHub-flavored Markdown and external badge/image services versions.
-- A concise impact assessment and reproducible steps.
-- Any safe logs or minimal proof needed to verify the issue.
-
-Allow reasonable time for triage and a coordinated fix before public disclosure. Do not access, modify, or exfiltrate data that does not belong to you.
-
-## Security scope and limitations
-
-The profile README may load third-party badge, animation, and visitor-counter resources. Review external services before relying on them, avoid embedding secrets or private information, and keep project status statements consistent with verifiable repository contents.
-
-## Maintainer practices
-
-- Never commit API keys, bot tokens, passwords, private keys, or production configuration.
-- Keep dependencies and GitHub Actions updated; review automated dependency alerts.
-- Validate untrusted input and apply least-privilege access.
-- Add regression tests for confirmed vulnerabilities.
-- Do not claim a security audit or production readiness unless independently verified.
+This repository has not undergone an independent security audit.

@@ -6,6 +6,8 @@
 
 # SOROUSHTECHCRAFT
 
+[English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
+
 **Software Engineer · AI Enthusiast · Cognitive Science Researcher**
 
 [Website](https://soroushtechcraft.ir/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
@@ -14,25 +16,18 @@
 
 ## About
 
-I'm Soroush Soleimani. I build software, work with Python, and spend a lot of time learning how intelligent systems work.
+I'm Soroush Soleimani. I build software, work with Python, and study how intelligent systems work. My main interests are software engineering, artificial intelligence, and cognitive science—especially learning, memory, attention, and decision-making.
 
-My main interests are **software engineering, artificial intelligence, and cognitive science**. What draws me to cognitive science is the chance to study learning, memory, attention, and decision-making—and then ask what those findings can teach us about building better AI systems.
-
-I use projects to test ideas and learn by doing. Some are practical developer tools; others are experiments that help me understand a topic more deeply.
+I use projects to test ideas and learn by building. I describe project status by what can be inspected and run today; planned work is kept separate from implemented functionality.
 
 ## Featured projects
 
-These are the projects that best represent my current work. The stage shown here reflects what is implemented in each repository today, not its longer-term roadmap.
-
-| Project | Focus | Current stage |
-|---|---|---|
-| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | Advanced Python exercises with reference implementations, tests, and engineering trade-off discussions. | **In progress** · 26 of 300 planned challenges published |
-| [**MindScope**](https://github.com/soroushtechcraft/MindScope) | A local-first cognitive research companion for recording focus sessions, trying a short word-recall task, and reviewing descriptive results. | **Research prototype** · Not a validated assessment or medical tool |
-| [**SoroushTechCraft Guardian**](https://github.com/soroushtechcraft/SoroushTechCraft-Guardian) | A FastAPI service and Telegram assistant for DNS/TLS inspection and domain-change monitoring. | **Early-stage implementation** · Core checks and monitoring are available |
-| [**SoroushTechCraft Sentinel**](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) | A Telegram group-management bot with moderation commands, audit events, and basic flood control. | **MVP** · Core moderation workflow implemented |
-| [**SoroushTechCraft Downloader**](https://github.com/soroushtechcraft/SoroushTechCraft-Downloader) | A Telegram bot for retrieving publicly accessible media through yt-dlp extractors. | **Early MVP** · Platform compatibility still needs ongoing integration testing |
-
-I prefer to describe a project by what someone can run and verify today. Planned features are kept in the roadmap rather than presented as completed functionality.
+- [Python Expert Challenges](https://github.com/soroushtechcraft/Python-Expert-Challenges) — advanced Python exercises, reference implementations, and tests.
+- [MindScope](https://github.com/soroushtechcraft/MindScope) — a local-first cognitive research prototype; not a validated assessment or medical tool.
+- [SoroushTechCraft LocalAI](https://github.com/soroushtechcraft/SoroushTechCraft-LocalAI) — a local workspace for language models through Ollama.
+- [Language Detector](https://github.com/soroushtechcraft/SoroushTechCraft-Language-Detector) — speech and text language identification with Python.
+- [Sentinel](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) — Telegram group management and basic moderation.
+- [Exam Engine](https://github.com/soroushtechcraft/SoroushTechCraft-Exam-Engine) — a standalone online examination engine.
 
 ## Areas I'm exploring
 
@@ -41,22 +36,5 @@ I prefer to describe a project by what someone can run and verify today. Planned
 - Human learning, memory, attention, and decision-making
 - Python and software engineering
 - Open-source tools and research projects
-<hr>
-<div align="center" >
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Rubik+Wet+Paint&size=35&pause=1000&color=329300&vCenter=true&width=435&lines=%20Soroush%20Tech%20Craft)](https://github.com/soroushtechcraft)
-</div>
-
-<hr>
-
-SoroushTechCraft is where I publish projects, document what I learn, and work through ideas that may become useful tools.
-
-<div align="center">
-
-**Turning curiosity into technology.** ✨
-
-</div>
-
-
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=soroushtechcraft/soroushtechcraft/README.md" />
-
+**Turning curiosity into technology.**
