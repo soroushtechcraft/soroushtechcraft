@@ -6,9 +6,9 @@
 
 # SOROUSHTECHCRAFT
 
-**Software Engineer · AI Enthusiast · Cognitive Science Researcher**
+**Software Engineer · AI Enthusiast · Cognitive Science Learner**
 
-[Website](https://soroushtechcraft.ir/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
+[Website](https://soroushtechcraft.github.io/) · [Academy](https://soroushtechcraft.ir/package/) · [Knowledge Hub](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
 
 </div>
 
@@ -26,7 +26,7 @@ These are the projects that best represent my current work. The stage shown here
 
 | Project | Focus | Current stage |
 |---|---|---|
-| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | Advanced Python exercises with reference implementations, tests, and engineering trade-off discussions. | **In progress** · 26 of 300 planned challenges published |
+| [**Python Expert Challenges**](https://github.com/soroushtechcraft/Python-Expert-Challenges) | Advanced Python exercises with reference implementations, tests, and engineering trade-off discussions. | **38 complete** · 10 newer implementations passed pytest; final lint pending · 300 planned |
 | [**MindScope**](https://github.com/soroushtechcraft/MindScope) | A local-first cognitive research companion for recording focus sessions, trying a short word-recall task, and reviewing descriptive results. | **Research prototype** · Not a validated assessment or medical tool |
 | [**SoroushTechCraft Guardian**](https://github.com/soroushtechcraft/SoroushTechCraft-Guardian) | A FastAPI service and Telegram assistant for DNS/TLS inspection and domain-change monitoring. | **Early-stage implementation** · Core checks and monitoring are available |
 | [**SoroushTechCraft Sentinel**](https://github.com/soroushtechcraft/SoroushTechCraft-Sentinel) | A Telegram group-management bot with moderation commands, audit events, and basic flood control. | **MVP** · Core moderation workflow implemented |
