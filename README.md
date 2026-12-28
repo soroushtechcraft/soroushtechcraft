@@ -8,7 +8,7 @@
 
 **Software Engineer · AI Enthusiast · Cognitive Science Learner**
 
-[Website](https://soroushtechcraft.github.io/) · [Academy](https://soroushtechcraft.ir/package/) · [Knowledge Hub](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani)
+[Website](https://soroushtechcraft.github.io/) · [Academy](https://soroushtechcraft.ir/package/) · [Knowledge Hub](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani) | [Roadmap](https://soroushtechcraft.github.io/roadmap/)
 
 </div>
 
