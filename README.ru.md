@@ -4,7 +4,7 @@
 
 **Инженер-программист · энтузиаст ИИ · изучаю когнитивные науки**
 
-[Сайт](https://soroushtechcraft.github.io/) · [Академия](https://soroushtechcraft.ir/package/) · [База знаний](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani/) · [План развития](https://soroushtechcraft.github.io/roadmap/)
+[Сайт](https://soroushtechcraft.github.io/) · [Академия](https://soroushtechcraft.ir/package/) · [База знаний](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani/) · [План развития](https://soroushtechcraft.github.io/roadmap/) · [Контакты](https://soroushtechcraft.github.io/contact/)
 
 ## Обо мне
 Я занимаюсь разработкой ПО, Python и изучением интеллектуальных систем. Мои интересы находятся на пересечении программной инженерии, искусственного интеллекта и когнитивных наук — особенно в том, как обучение, память, внимание и принятие решений помогают создавать более эффективные интеллектуальные системы.
