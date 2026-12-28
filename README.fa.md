@@ -4,7 +4,7 @@
 
 **مهندس نرم‌افزار · علاقه‌مند به هوش مصنوعی · در حال مطالعه علوم شناختی**
 
-[وب‌سایت](https://soroushtechcraft.github.io/) · [آکادمی](https://soroushtechcraft.ir/package/) · [دانش‌نامه](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani/) · [نقشه راه](https://soroushtechcraft.github.io/roadmap/)
+[وب‌سایت](https://soroushtechcraft.github.io/) · [آکادمی](https://soroushtechcraft.ir/package/) · [دانش‌نامه](https://soroushtechcraft.ir/articles/) · [LinkedIn](https://www.linkedin.com/in/soroushsoleimani/) · [نقشه راه](https://soroushtechcraft.github.io/roadmap/) · [ارتباط](https://soroushtechcraft.github.io/contact/)
 
 ## درباره من
 من روی توسعه نرم‌افزار، Python و مطالعه سامانه‌های هوشمند کار می‌کنم. علاقه اصلی‌ام در پیوند میان مهندسی نرم‌افزار، هوش مصنوعی و علوم شناختی است؛ به‌ویژه اینکه یادگیری، حافظه، توجه و تصمیم‌گیری چگونه می‌توانند به طراحی بهتر سامانه‌های هوشمند کمک کنند.
