@@ -23,5 +23,8 @@
     "wordpress-rest-api",
     "ai-agents",
     "content-api"
-  ]
+  ],
+  "bin": {
+    "stc": "./bin/stc.js"
+  }
 }
