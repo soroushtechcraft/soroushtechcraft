@@ -26,5 +26,8 @@
   ],
   "bin": {
     "stc": "./bin/stc.js"
+  },
+  "scripts": {
+    "test": "node --test"
   }
 }
