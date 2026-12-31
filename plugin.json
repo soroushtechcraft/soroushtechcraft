@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "soroushtechcraft.agent-resources",
+  "displayName": "SoroushTechCraft Agent Resources",
+  "version": "1.0.0",
+  "description": "Official agent instructions and skills for discovering SoroushTechCraft's public learning resources and read-only content API.",
+  "author": {
+    "name": "SoroushTechCraft",
+    "url": "https://soroushtechcraft.ir/"
+  },
+  "homepage": "https://soroushtechcraft.ir/developers/",
+  "repository": "https://github.com/soroushtechcraft/soroushtechcraft",
+  "license": "MIT",
+  "keywords": [
+    "SoroushTechCraft",
+    "Python",
+    "AI",
+    "machine-learning",
+    "Unix",
+    "Linux",
+    "cognitive-science",
+    "WordPress-REST-API"
+  ],
+  "extensions": {}
+}
