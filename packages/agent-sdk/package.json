@@ -1,0 +1,27 @@
+{
+  "name": "@soroushtechcraft/agent-sdk",
+  "version": "0.1.0",
+  "description": "Read-only JavaScript SDK for public SoroushTechCraft articles and pages.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soroushtechcraft/soroushtechcraft.git",
+    "directory": "packages/agent-sdk"
+  },
+  "homepage": "https://soroushtechcraft.ir/developers/",
+  "license": "MIT",
+  "keywords": [
+    "soroushtechcraft",
+    "sdk",
+    "wordpress-rest-api",
+    "ai-agents",
+    "content-api"
+  ]
+}
